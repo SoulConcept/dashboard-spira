@@ -9058,7 +9058,7 @@ window.SPIRA_DATA = {
         "monthIndex": 11,
         "budget": 2000,
         "linkedin": 0,
-        "google": 2710.21,
+        "google": 2928.27,
         "leads": null,
         "source": "Notion · sincronizado el 30 de noviembre de 2026"
       }
@@ -9367,7 +9367,7 @@ window.SPIRA_DATA = {
         "monthIndex": 11,
         "budget": 1000,
         "linkedin": 0,
-        "google": 1316.98,
+        "google": 1440.31,
         "leads": null,
         "source": "Notion · sincronizado el 30 de noviembre de 2026",
         "country": "Colombia"
@@ -9521,7 +9521,7 @@ window.SPIRA_DATA = {
         "monthIndex": 11,
         "budget": 1000,
         "linkedin": 0,
-        "google": 1367.93,
+        "google": 1462.66,
         "leads": null,
         "source": "Notion · sincronizado el 30 de noviembre de 2026",
         "country": "México"
