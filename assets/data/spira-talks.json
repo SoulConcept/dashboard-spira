@@ -6,18 +6,18 @@
     "stale": false,
     "status": "ready",
     "unclassifiedBroadcasts": [],
-    "analyticsThrough": "2026-11-28",
+    "analyticsThrough": "2026-11-29",
     "reachStatus": "available",
-    "reachCoverage": "Impresiones y CTR: cobertura disponible 20260928 – 20261129.",
+    "reachCoverage": "Impresiones y CTR: cobertura disponible 20260928 – 20261130.",
     "methodology": "On-demand y Estrenos confirmados ≥600 s, publicación desde 2026-01-13. Ventanas de 7/30/60 días de YouTube (America/Los_Angeles), publicación incluida; corte conservador de 3 días por latencia de Analytics."
   },
   "summary": {
     "episodes": 12,
-    "views": 7990,
-    "watchHours": 1153.7500000000002,
-    "averageViewDurationSeconds": 561.5051314142678,
-    "averageViewPercentage": 20.421904881101376,
-    "thumbnailCTR": 0.008685761555164926
+    "views": 7993,
+    "watchHours": 1153.7666666666669,
+    "averageViewDurationSeconds": 561.1406230451645,
+    "averageViewPercentage": 20.416160390341545,
+    "thumbnailCTR": 0.008715722750447843
   },
   "episodes": [
     {
@@ -35,16 +35,16 @@
         "favoriteCount": "0",
         "commentCount": "1"
       },
-      "views": 2246,
+      "views": 2247,
       "views7d": 115,
       "views30d": 930,
       "views60d": 2019,
       "watchHours": 254.93333333333334,
-      "averageViewDurationSeconds": 444,
-      "averageViewPercentage": 15.7,
+      "averageViewDurationSeconds": 443,
+      "averageViewPercentage": 15.689999999999998,
       "averageViewPercentage30d": 17.94,
-      "thumbnailImpressions": 18244,
-      "thumbnailCTR": 0.00920850690638018,
+      "thumbnailImpressions": 18252,
+      "thumbnailCTR": 0.009259259259259259,
       "subscribersGained": 5,
       "subscribersLost": 0,
       "likes": 18,
@@ -63,7 +63,7 @@
       "isConfirmedPremiere": false,
       "url": "https://www.youtube.com/watch?v=is31PpNqJI4",
       "publicStatistics": {
-        "viewCount": "1479",
+        "viewCount": "1481",
         "likeCount": "6",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -77,8 +77,8 @@
       "averageViewDurationSeconds": 609,
       "averageViewPercentage": 22.65,
       "averageViewPercentage30d": 24.65,
-      "thumbnailImpressions": 9217,
-      "thumbnailCTR": 0.006835195833785396,
+      "thumbnailImpressions": 9221,
+      "thumbnailCTR": 0.006832230777572931,
       "subscribersGained": 3,
       "subscribersLost": 1,
       "likes": 6,
@@ -137,16 +137,16 @@
         "favoriteCount": "0",
         "commentCount": "2"
       },
-      "views": 652,
+      "views": 654,
       "views7d": 20,
       "views30d": 375,
       "views60d": 552,
-      "watchHours": 98.81666666666666,
-      "averageViewDurationSeconds": 614,
-      "averageViewPercentage": 27.41,
+      "watchHours": 98.83333333333333,
+      "averageViewDurationSeconds": 613,
+      "averageViewPercentage": 27.36,
       "averageViewPercentage30d": 29.23,
-      "thumbnailImpressions": 196,
-      "thumbnailCTR": 0.025510204081632654,
+      "thumbnailImpressions": 197,
+      "thumbnailCTR": 0.025380710659898477,
       "subscribersGained": 5,
       "subscribersLost": 0,
       "likes": 4,
@@ -199,7 +199,7 @@
       "isConfirmedPremiere": false,
       "url": "https://www.youtube.com/watch?v=J0tTT2jL_0M",
       "publicStatistics": {
-        "viewCount": "2047",
+        "viewCount": "2048",
         "likeCount": "8",
         "dislikeCount": "1",
         "favoriteCount": "0",
@@ -213,8 +213,8 @@
       "averageViewDurationSeconds": 497,
       "averageViewPercentage": 17.04,
       "averageViewPercentage30d": 27.169999999999998,
-      "thumbnailImpressions": 423,
-      "thumbnailCTR": 0.01182033096926714,
+      "thumbnailImpressions": 425,
+      "thumbnailCTR": 0.011764705882352941,
       "subscribersGained": 1,
       "subscribersLost": 0,
       "likes": 8,
@@ -4016,38 +4016,6 @@
     },
     {
       "type": "reach",
-      "date": "20261127",
-      "videoId": "J0tTT2jL_0M",
-      "impressions": 1,
-      "ctr": 0,
-      "reportId": "17863314992"
-    },
-    {
-      "type": "reach",
-      "date": "20261127",
-      "videoId": "a383EGc0Xyw",
-      "impressions": 4,
-      "ctr": 0,
-      "reportId": "17863314992"
-    },
-    {
-      "type": "reach",
-      "date": "20261127",
-      "videoId": "cIgNsOPrLdo",
-      "impressions": 2,
-      "ctr": 0.5,
-      "reportId": "17863314992"
-    },
-    {
-      "type": "reach",
-      "date": "20261127",
-      "videoId": "is31PpNqJI4",
-      "impressions": 5,
-      "ctr": 0,
-      "reportId": "17863314992"
-    },
-    {
-      "type": "reach",
       "date": "20261129",
       "videoId": "-x8vtHAiDLM",
       "impressions": 4,
@@ -4117,7 +4085,79 @@
       "impressions": 69,
       "ctr": 0,
       "reportId": "20853440119"
+    },
+    {
+      "type": "reach",
+      "date": "20261130",
+      "videoId": "-x8vtHAiDLM",
+      "impressions": 8,
+      "ctr": 0.125,
+      "reportId": "20860247178"
+    },
+    {
+      "type": "reach",
+      "date": "20261130",
+      "videoId": "J0tTT2jL_0M",
+      "impressions": 2,
+      "ctr": 0,
+      "reportId": "20860247178"
+    },
+    {
+      "type": "reach",
+      "date": "20261130",
+      "videoId": "a383EGc0Xyw",
+      "impressions": 1,
+      "ctr": 0,
+      "reportId": "20860247178"
+    },
+    {
+      "type": "reach",
+      "date": "20261130",
+      "videoId": "cIgNsOPrLdo",
+      "impressions": 1,
+      "ctr": 0,
+      "reportId": "20860247178"
+    },
+    {
+      "type": "reach",
+      "date": "20261130",
+      "videoId": "is31PpNqJI4",
+      "impressions": 4,
+      "ctr": 0,
+      "reportId": "20860247178"
+    },
+    {
+      "type": "reach",
+      "date": "20261127",
+      "videoId": "J0tTT2jL_0M",
+      "impressions": 1,
+      "ctr": 0,
+      "reportId": "20858194099"
+    },
+    {
+      "type": "reach",
+      "date": "20261127",
+      "videoId": "a383EGc0Xyw",
+      "impressions": 3,
+      "ctr": 0,
+      "reportId": "20858194099"
+    },
+    {
+      "type": "reach",
+      "date": "20261127",
+      "videoId": "cIgNsOPrLdo",
+      "impressions": 2,
+      "ctr": 0.5,
+      "reportId": "20858194099"
+    },
+    {
+      "type": "reach",
+      "date": "20261127",
+      "videoId": "is31PpNqJI4",
+      "impressions": 5,
+      "ctr": 0,
+      "reportId": "20858194099"
     }
   ],
-  "updatedAt": "2026-12-01T10:31:45.036Z"
+  "updatedAt": "2026-12-02T13:58:46.445Z"
 }
