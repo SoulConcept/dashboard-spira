@@ -6,17 +6,17 @@
     "stale": false,
     "status": "ready",
     "unclassifiedBroadcasts": [],
-    "analyticsThrough": "2026-11-30",
-    "reachStatus": "available",
-    "reachCoverage": "Impresiones y CTR: cobertura disponible 20260928 – 20261201.",
+    "analyticsThrough": "2026-12-01",
+    "reachStatus": "stale",
+    "reachCoverage": "Impresiones y CTR: cobertura disponible 20260928 – 20261201. Última lectura de alcance no disponible.",
     "methodology": "On-demand y Estrenos confirmados ≥600 s, publicación desde 2026-01-13. Ventanas de 7/30/60 días de YouTube (America/Los_Angeles), publicación incluida; corte conservador de 3 días por latencia de Analytics."
   },
   "summary": {
     "episodes": 12,
-    "views": 8001,
-    "watchHours": 1154.966666666667,
-    "averageViewDurationSeconds": 561.4086989126359,
-    "averageViewPercentage": 20.420013748281466,
+    "views": 8004,
+    "watchHours": 1155.3833333333337,
+    "averageViewDurationSeconds": 561.4125437281359,
+    "averageViewPercentage": 20.421996501749128,
     "thumbnailCTR": 0.008706724482070343
   },
   "episodes": [
@@ -29,7 +29,7 @@
       "isConfirmedPremiere": true,
       "url": "https://www.youtube.com/watch?v=-x8vtHAiDLM",
       "publicStatistics": {
-        "viewCount": "2252",
+        "viewCount": "2261",
         "likeCount": "18",
         "dislikeCount": "1",
         "favoriteCount": "0",
@@ -63,19 +63,19 @@
       "isConfirmedPremiere": false,
       "url": "https://www.youtube.com/watch?v=is31PpNqJI4",
       "publicStatistics": {
-        "viewCount": "1488",
+        "viewCount": "1505",
         "likeCount": "6",
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
       },
-      "views": 1478,
+      "views": 1480,
       "views7d": 25,
       "views30d": 214,
       "views60d": 922,
-      "watchHours": 231.88333333333333,
+      "watchHours": 232.3,
       "averageViewDurationSeconds": 609,
-      "averageViewPercentage": 22.65,
+      "averageViewPercentage": 22.66,
       "averageViewPercentage30d": 24.65,
       "thumbnailImpressions": 9225,
       "thumbnailCTR": 0.006829268292682927,
@@ -205,7 +205,7 @@
         "favoriteCount": "0",
         "commentCount": "0"
       },
-      "views": 2047,
+      "views": 2048,
       "views7d": 14,
       "views30d": 184,
       "views60d": 643,
@@ -4223,5 +4223,5 @@
       "reportId": "20864790667"
     }
   ],
-  "updatedAt": "2026-12-03T10:12:45.007Z"
+  "updatedAt": "2026-12-04T10:20:17.751Z"
 }
