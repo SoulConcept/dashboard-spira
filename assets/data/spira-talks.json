@@ -6,18 +6,18 @@
     "stale": false,
     "status": "ready",
     "unclassifiedBroadcasts": [],
-    "analyticsThrough": "2026-12-08",
+    "analyticsThrough": "2026-12-11",
     "reachStatus": "available",
-    "reachCoverage": "Impresiones y CTR: cobertura disponible 20260928 – 20261210.",
+    "reachCoverage": "Impresiones y CTR: cobertura disponible 20260928 – 20261212.",
     "methodology": "On-demand y Estrenos confirmados ≥600 s, publicación desde 2026-01-13. Ventanas de 7/30/60 días de YouTube (America/Los_Angeles), publicación incluida; corte conservador de 3 días por latencia de Analytics."
   },
   "summary": {
     "episodes": 12,
-    "views": 8155,
-    "watchHours": 1177.5333333333335,
-    "averageViewDurationSeconds": 562.2659717964439,
-    "averageViewPercentage": 20.45197057020233,
-    "thumbnailCTR": 0.008467482292337411
+    "views": 8190,
+    "watchHours": 1184.0000000000002,
+    "averageViewDurationSeconds": 563.1075702075702,
+    "averageViewPercentage": 20.493091575091572,
+    "thumbnailCTR": 0.008497588090598345
   },
   "episodes": [
     {
@@ -29,22 +29,22 @@
       "isConfirmedPremiere": true,
       "url": "https://www.youtube.com/watch?v=-x8vtHAiDLM",
       "publicStatistics": {
-        "viewCount": "2278",
+        "viewCount": "2285",
         "likeCount": "18",
         "dislikeCount": "1",
         "favoriteCount": "0",
         "commentCount": "1"
       },
-      "views": 2275,
+      "views": 2278,
       "views7d": 115,
       "views30d": 930,
       "views60d": 2019,
-      "watchHours": 258.1333333333333,
-      "averageViewDurationSeconds": 444,
-      "averageViewPercentage": 15.7,
+      "watchHours": 258.25,
+      "averageViewDurationSeconds": 443,
+      "averageViewPercentage": 15.689999999999998,
       "averageViewPercentage30d": 17.94,
-      "thumbnailImpressions": 18443,
-      "thumbnailCTR": 0.009326031556688175,
+      "thumbnailImpressions": 18451,
+      "thumbnailCTR": 0.00932198796813181,
       "subscribersGained": 5,
       "subscribersLost": 0,
       "likes": 18,
@@ -63,22 +63,22 @@
       "isConfirmedPremiere": false,
       "url": "https://www.youtube.com/watch?v=is31PpNqJI4",
       "publicStatistics": {
-        "viewCount": "1615",
+        "viewCount": "1641",
         "likeCount": "6",
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
       },
-      "views": 1591,
+      "views": 1618,
       "views7d": 25,
       "views30d": 214,
       "views60d": 922,
-      "watchHours": 249.71666666666667,
-      "averageViewDurationSeconds": 608,
-      "averageViewPercentage": 22.63,
+      "watchHours": 256,
+      "averageViewDurationSeconds": 614,
+      "averageViewPercentage": 22.86,
       "averageViewPercentage30d": 24.65,
-      "thumbnailImpressions": 10955,
-      "thumbnailCTR": 0.006389776357827476,
+      "thumbnailImpressions": 11127,
+      "thumbnailCTR": 0.006291003864473802,
       "subscribersGained": 3,
       "subscribersLost": 1,
       "likes": 6,
@@ -97,7 +97,7 @@
       "isConfirmedPremiere": false,
       "url": "https://www.youtube.com/watch?v=WvxHxgmVwyo",
       "publicStatistics": {
-        "viewCount": "90",
+        "viewCount": "91",
         "likeCount": "0",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -111,8 +111,8 @@
       "averageViewDurationSeconds": 509,
       "averageViewPercentage": 18.52,
       "averageViewPercentage30d": 18.45,
-      "thumbnailImpressions": 53,
-      "thumbnailCTR": 0.03773584905660377,
+      "thumbnailImpressions": 59,
+      "thumbnailCTR": 0.03389830508474576,
       "subscribersGained": 0,
       "subscribersLost": 0,
       "likes": 0,
@@ -131,13 +131,13 @@
       "isConfirmedPremiere": false,
       "url": "https://www.youtube.com/watch?v=cIgNsOPrLdo",
       "publicStatistics": {
-        "viewCount": "659",
+        "viewCount": "660",
         "likeCount": "4",
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "2"
       },
-      "views": 659,
+      "views": 660,
       "views7d": 20,
       "views30d": 375,
       "views60d": 552,
@@ -145,8 +145,8 @@
       "averageViewDurationSeconds": 612,
       "averageViewPercentage": 27.310000000000002,
       "averageViewPercentage30d": 29.23,
-      "thumbnailImpressions": 207,
-      "thumbnailCTR": 0.024154589371980676,
+      "thumbnailImpressions": 217,
+      "thumbnailCTR": 0.02304147465437788,
       "subscribersGained": 5,
       "subscribersLost": 0,
       "likes": 4,
@@ -165,7 +165,7 @@
       "isConfirmedPremiere": true,
       "url": "https://www.youtube.com/watch?v=OAj0xNdEG90",
       "publicStatistics": {
-        "viewCount": "429",
+        "viewCount": "431",
         "likeCount": "1",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -179,8 +179,8 @@
       "averageViewDurationSeconds": 637,
       "averageViewPercentage": 23.73,
       "averageViewPercentage30d": 23.99,
-      "thumbnailImpressions": 106,
-      "thumbnailCTR": 0.009433962264150943,
+      "thumbnailImpressions": 114,
+      "thumbnailCTR": 0.02631578947368421,
       "subscribersGained": 2,
       "subscribersLost": 0,
       "likes": 1,
@@ -199,22 +199,22 @@
       "isConfirmedPremiere": false,
       "url": "https://www.youtube.com/watch?v=J0tTT2jL_0M",
       "publicStatistics": {
-        "viewCount": "2053",
+        "viewCount": "2054",
         "likeCount": "8",
         "dislikeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
       },
-      "views": 2051,
+      "views": 2053,
       "views7d": 14,
       "views30d": 184,
       "views60d": 643,
       "watchHours": 271.73333333333335,
       "averageViewDurationSeconds": 497,
-      "averageViewPercentage": 17.02,
+      "averageViewPercentage": 17.01,
       "averageViewPercentage30d": 27.169999999999998,
-      "thumbnailImpressions": 459,
-      "thumbnailCTR": 0.010893246187363835,
+      "thumbnailImpressions": 474,
+      "thumbnailCTR": 0.012658227848101266,
       "subscribersGained": 1,
       "subscribersLost": 0,
       "likes": 8,
@@ -247,7 +247,7 @@
       "averageViewDurationSeconds": 965,
       "averageViewPercentage": 33.46,
       "averageViewPercentage30d": 35.34,
-      "thumbnailImpressions": 40,
+      "thumbnailImpressions": 46,
       "thumbnailCTR": 0,
       "subscribersGained": 0,
       "subscribersLost": 0,
@@ -281,8 +281,8 @@
       "averageViewDurationSeconds": 748,
       "averageViewPercentage": 25.96,
       "averageViewPercentage30d": 23.95,
-      "thumbnailImpressions": 63,
-      "thumbnailCTR": 0.031746031746031744,
+      "thumbnailImpressions": 67,
+      "thumbnailCTR": 0.029850746268656716,
       "subscribersGained": 1,
       "subscribersLost": 0,
       "likes": 6,
@@ -307,15 +307,15 @@
         "favoriteCount": "0",
         "commentCount": "1"
       },
-      "views": 161,
+      "views": 162,
       "views7d": 72,
       "views30d": 123,
       "views60d": 129,
       "watchHours": 16.45,
-      "averageViewDurationSeconds": 370,
-      "averageViewPercentage": 12.83,
+      "averageViewDurationSeconds": 367,
+      "averageViewPercentage": 12.76,
       "averageViewPercentage30d": 14.01,
-      "thumbnailImpressions": 27,
+      "thumbnailImpressions": 30,
       "thumbnailCTR": 0,
       "subscribersGained": 2,
       "subscribersLost": 0,
@@ -349,8 +349,8 @@
       "averageViewDurationSeconds": 683,
       "averageViewPercentage": 23.71,
       "averageViewPercentage30d": 24.7,
-      "thumbnailImpressions": 15,
-      "thumbnailCTR": 0.06666666666666667,
+      "thumbnailImpressions": 17,
+      "thumbnailCTR": 0.058823529411764705,
       "subscribersGained": 3,
       "subscribersLost": 0,
       "likes": 4,
@@ -383,7 +383,7 @@
       "averageViewDurationSeconds": 508,
       "averageViewPercentage": 17.69,
       "averageViewPercentage30d": 6.94,
-      "thumbnailImpressions": 12,
+      "thumbnailImpressions": 14,
       "thumbnailCTR": 0,
       "subscribersGained": 0,
       "subscribersLost": 0,
@@ -403,22 +403,22 @@
       "isConfirmedPremiere": true,
       "url": "https://www.youtube.com/watch?v=a383EGc0Xyw",
       "publicStatistics": {
-        "viewCount": "389",
+        "viewCount": "393",
         "likeCount": "3",
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
       },
-      "views": 388,
+      "views": 389,
       "views7d": 62,
       "views30d": 127,
       "views60d": 129,
-      "watchHours": 90.3,
-      "averageViewDurationSeconds": 1071,
-      "averageViewPercentage": 37.83,
+      "watchHours": 90.36666666666666,
+      "averageViewDurationSeconds": 1068,
+      "averageViewPercentage": 37.74,
       "averageViewPercentage30d": 16.62,
-      "thumbnailImpressions": 680,
-      "thumbnailCTR": 0.007352941176470588,
+      "thumbnailImpressions": 687,
+      "thumbnailCTR": 0.00727802037845706,
       "subscribersGained": 1,
       "subscribersLost": 0,
       "likes": 3,
@@ -4384,46 +4384,6 @@
     },
     {
       "type": "reach",
-      "date": "20261208",
-      "videoId": "-x8vtHAiDLM",
-      "impressions": 15,
-      "ctr": 0,
-      "reportId": "17914031197"
-    },
-    {
-      "type": "reach",
-      "date": "20261208",
-      "videoId": "J0tTT2jL_0M",
-      "impressions": 1,
-      "ctr": 0,
-      "reportId": "17914031197"
-    },
-    {
-      "type": "reach",
-      "date": "20261208",
-      "videoId": "a383EGc0Xyw",
-      "impressions": 9,
-      "ctr": 0,
-      "reportId": "17914031197"
-    },
-    {
-      "type": "reach",
-      "date": "20261208",
-      "videoId": "cIgNsOPrLdo",
-      "impressions": 1,
-      "ctr": 0,
-      "reportId": "17914031197"
-    },
-    {
-      "type": "reach",
-      "date": "20261208",
-      "videoId": "is31PpNqJI4",
-      "impressions": 341,
-      "ctr": 0,
-      "reportId": "17914031197"
-    },
-    {
-      "type": "reach",
       "date": "20261207",
       "videoId": "-x8vtHAiDLM",
       "impressions": 3,
@@ -4613,7 +4573,239 @@
       "impressions": 151,
       "ctr": 0,
       "reportId": "17924164249"
+    },
+    {
+      "type": "reach",
+      "date": "20261212",
+      "videoId": "-x8vtHAiDLM",
+      "impressions": 6,
+      "ctr": 0,
+      "reportId": "20922983676"
+    },
+    {
+      "type": "reach",
+      "date": "20261212",
+      "videoId": "J0tTT2jL_0M",
+      "impressions": 11,
+      "ctr": 0.09090909090909091,
+      "reportId": "20922983676"
+    },
+    {
+      "type": "reach",
+      "date": "20261212",
+      "videoId": "OAj0xNdEG90",
+      "impressions": 6,
+      "ctr": 0.3333333333333333,
+      "reportId": "20922983676"
+    },
+    {
+      "type": "reach",
+      "date": "20261212",
+      "videoId": "WvxHxgmVwyo",
+      "impressions": 5,
+      "ctr": 0,
+      "reportId": "20922983676"
+    },
+    {
+      "type": "reach",
+      "date": "20261212",
+      "videoId": "Z2X73m3A2Vw",
+      "impressions": 2,
+      "ctr": 0,
+      "reportId": "20922983676"
+    },
+    {
+      "type": "reach",
+      "date": "20261212",
+      "videoId": "a383EGc0Xyw",
+      "impressions": 3,
+      "ctr": 0,
+      "reportId": "20922983676"
+    },
+    {
+      "type": "reach",
+      "date": "20261212",
+      "videoId": "cIgNsOPrLdo",
+      "impressions": 8,
+      "ctr": 0,
+      "reportId": "20922983676"
+    },
+    {
+      "type": "reach",
+      "date": "20261212",
+      "videoId": "eVMykVYYFkQ",
+      "impressions": 5,
+      "ctr": 0,
+      "reportId": "20922983676"
+    },
+    {
+      "type": "reach",
+      "date": "20261212",
+      "videoId": "is31PpNqJI4",
+      "impressions": 103,
+      "ctr": 0,
+      "reportId": "20922983676"
+    },
+    {
+      "type": "reach",
+      "date": "20261212",
+      "videoId": "moGOE2ZtjUc",
+      "impressions": 1,
+      "ctr": 0,
+      "reportId": "20922983676"
+    },
+    {
+      "type": "reach",
+      "date": "20261212",
+      "videoId": "n8WeUcOCX9E",
+      "impressions": 3,
+      "ctr": 0,
+      "reportId": "20922983676"
+    },
+    {
+      "type": "reach",
+      "date": "20261212",
+      "videoId": "voKw2nx2Vj8",
+      "impressions": 1,
+      "ctr": 0,
+      "reportId": "20922983676"
+    },
+    {
+      "type": "reach",
+      "date": "20261211",
+      "videoId": "-x8vtHAiDLM",
+      "impressions": 2,
+      "ctr": 0,
+      "reportId": "17928824057"
+    },
+    {
+      "type": "reach",
+      "date": "20261211",
+      "videoId": "J0tTT2jL_0M",
+      "impressions": 4,
+      "ctr": 0,
+      "reportId": "17928824057"
+    },
+    {
+      "type": "reach",
+      "date": "20261211",
+      "videoId": "OAj0xNdEG90",
+      "impressions": 2,
+      "ctr": 0,
+      "reportId": "17928824057"
+    },
+    {
+      "type": "reach",
+      "date": "20261211",
+      "videoId": "WvxHxgmVwyo",
+      "impressions": 1,
+      "ctr": 0,
+      "reportId": "17928824057"
+    },
+    {
+      "type": "reach",
+      "date": "20261211",
+      "videoId": "Z2X73m3A2Vw",
+      "impressions": 1,
+      "ctr": 0,
+      "reportId": "17928824057"
+    },
+    {
+      "type": "reach",
+      "date": "20261211",
+      "videoId": "a383EGc0Xyw",
+      "impressions": 4,
+      "ctr": 0,
+      "reportId": "17928824057"
+    },
+    {
+      "type": "reach",
+      "date": "20261211",
+      "videoId": "cIgNsOPrLdo",
+      "impressions": 2,
+      "ctr": 0,
+      "reportId": "17928824057"
+    },
+    {
+      "type": "reach",
+      "date": "20261211",
+      "videoId": "eVMykVYYFkQ",
+      "impressions": 1,
+      "ctr": 0,
+      "reportId": "17928824057"
+    },
+    {
+      "type": "reach",
+      "date": "20261211",
+      "videoId": "is31PpNqJI4",
+      "impressions": 68,
+      "ctr": 0,
+      "reportId": "17928824057"
+    },
+    {
+      "type": "reach",
+      "date": "20261211",
+      "videoId": "moGOE2ZtjUc",
+      "impressions": 1,
+      "ctr": 0,
+      "reportId": "17928824057"
+    },
+    {
+      "type": "reach",
+      "date": "20261211",
+      "videoId": "n8WeUcOCX9E",
+      "impressions": 1,
+      "ctr": 0,
+      "reportId": "17928824057"
+    },
+    {
+      "type": "reach",
+      "date": "20261211",
+      "videoId": "voKw2nx2Vj8",
+      "impressions": 1,
+      "ctr": 0,
+      "reportId": "17928824057"
+    },
+    {
+      "type": "reach",
+      "date": "20261208",
+      "videoId": "-x8vtHAiDLM",
+      "impressions": 15,
+      "ctr": 0,
+      "reportId": "17927530126"
+    },
+    {
+      "type": "reach",
+      "date": "20261208",
+      "videoId": "J0tTT2jL_0M",
+      "impressions": 1,
+      "ctr": 0,
+      "reportId": "17927530126"
+    },
+    {
+      "type": "reach",
+      "date": "20261208",
+      "videoId": "a383EGc0Xyw",
+      "impressions": 9,
+      "ctr": 0,
+      "reportId": "17927530126"
+    },
+    {
+      "type": "reach",
+      "date": "20261208",
+      "videoId": "cIgNsOPrLdo",
+      "impressions": 1,
+      "ctr": 0,
+      "reportId": "17927530126"
+    },
+    {
+      "type": "reach",
+      "date": "20261208",
+      "videoId": "is31PpNqJI4",
+      "impressions": 342,
+      "ctr": 0,
+      "reportId": "17927530126"
     }
   ],
-  "updatedAt": "2026-12-12T07:24:24.749Z"
+  "updatedAt": "2026-12-14T08:05:40.728Z"
 }
