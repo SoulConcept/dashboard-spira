@@ -182,9 +182,9 @@ window.SPIRA_DATA = {
     "pipelineActive": 740555.27,
     "pipelineLost": 567600,
     "validation": {
-      "sourceRows": 377,
-      "usableLeadRows": 376,
-      "blankRows": 0,
+      "sourceRows": 380,
+      "usableLeadRows": 377,
+      "blankRows": 3,
       "qualifiedLeads2026Control": 280,
       "detailedRows2026": 280,
       "numberedDetailedRows2026": 278,
@@ -216,8 +216,8 @@ window.SPIRA_DATA = {
       "juneCountryRowsSum": 36,
       "juneControlDifference": 1,
       "source": "Exportaciones descargadas de las tres páginas de Notion el 26 de agosto de 2026",
-      "excludedRows": 1,
-      "incompleteRows": 1
+      "excludedRows": 3,
+      "incompleteRows": 0
     },
     "opportunities": [
       {
@@ -8855,7 +8855,7 @@ window.SPIRA_DATA = {
         "ropofySyncDate": "2026-12-11",
         "serviceCategory": "Learning – Formación / capacitación",
         "requestedTopic": "Capacitación en coaching y liderazgo",
-        "id": "https://app.notion.com/p/42f662d9fcba8054b17ed1aa9f6e5d5b",
+        "id": 375,
         "year": 2026,
         "monthIndex": 12,
         "country": "Colombia",
@@ -8866,6 +8866,29 @@ window.SPIRA_DATA = {
         "closeValue": 0,
         "origin": "Pago",
         "company": "Ambipar Response",
+        "sentDate": "4 de diciembre de 2026"
+      },
+      {
+        "stage": "3. Contactado / agendando",
+        "stageCode": 3,
+        "lossReason": null,
+        "stageSource": "Etapa",
+        "historicalStatus": "Sin contacto",
+        "channel": "Google",
+        "ropofySyncDate": "2026-12-15",
+        "serviceCategory": "Learning – Diagnóstico / consultoría",
+        "requestedTopic": "Estructurar el proceso de capacitación y fortalecer líderes de equipos de alto desempeño",
+        "id": 376,
+        "year": 2026,
+        "monthIndex": 12,
+        "country": "Colombia",
+        "rawCountry": "Colombia",
+        "commercial": "Daniela Hormizda",
+        "status": "3. Contactado / agendando",
+        "proposalValue": 0,
+        "closeValue": 0,
+        "origin": "Pago",
+        "company": "Discovery Enterprise Business",
         "sentDate": "4 de diciembre de 2026"
       }
     ]
