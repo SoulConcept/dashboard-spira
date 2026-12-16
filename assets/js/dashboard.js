@@ -587,7 +587,8 @@
     const proposals = sum(pipeline, 'proposals');
     const salesValue = sum(sales, 'value');
     const closes = sum(sales, 'closes');
-    const generatedPipeline = sum(pipeline, 'generated');
+    // Generado: todas las oportunidades del filtro, aunque su país ya no tenga pipeline activo.
+    const generatedPipeline = aggregateOpportunities(commercialOpportunityRows()).generated;
     const overallActivePipeline = aggregateOpportunities(commercialOpportunityRows({ ignoreCommercial:true })).activeValue;
     const share = overallActivePipeline ? pipelineValue / overallActivePipeline * 100 : 0;
     const leads = commercialOpportunityRows().length;
@@ -789,8 +790,9 @@
   function renderPipeline() {
     const rows = filteredPipeline();
     const total = sum(rows,'value');
-    const generated = sum(rows,'generated');
-    const lost = sum(rows,'lost');
+    const allFiltered = aggregateOpportunities(commercialOpportunityRows());
+    const generated = allFiltered.generated;
+    const lost = allFiltered.lostUsd;
     const maxValue = Math.max(...rows.map(row=>row.value),1);
     $('#pipelineTotalBadge').textContent = money(total);
     const support = $('#pipelineSupport');
