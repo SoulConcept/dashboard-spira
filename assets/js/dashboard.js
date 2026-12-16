@@ -645,13 +645,16 @@
         </div>
       </div>`;
     };
-    const groupHtml = (group, title) => {
+    const groupHtml = (group, title, summary) => {
       const items = stages.map((stage, index) => ({ stage, index })).filter(item => item.stage.group === group);
       const count = items.reduce((sum, item) => sum + item.stage.value, 0);
-      return `<div class="funnel-group-label"><span>${title}</span><span>${number(count)} leads</span></div>`
+      return `<div class="funnel-group-label"><span>${title}</span><span>${summary(count)}</span></div>`
         + items.map(item => stageRow(item.stage, item.index)).join('');
     };
-    const rowsHtml = groupHtml('path', 'Recorrido comercial') + groupHtml('exit', 'Salidas');
+    const byCode = code => (stages.find(stage => stage.code === code) || {}).value || 0;
+    const rowsHtml = groupHtml('path', 'En proceso y ganados (etapas 1 a 8)', count => `${number(count)} leads`)
+      + groupHtml('exit', 'Cerrados sin venta (etapas 9 y 10)',
+        count => `${number(byCode(9))} perdidos + ${number(byCode(10))} descartados = ${number(count)} leads`);
 
     container.innerHTML = `<div class="funnel-html-chart">
       <div class="funnel-total"><span>Leads entregados</span><strong>${number(leadCount)}</strong></div>
