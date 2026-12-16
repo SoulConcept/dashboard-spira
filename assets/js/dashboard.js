@@ -356,14 +356,31 @@
     return `${yearLabel}${monthLabel}${countryLabel}${commercialLabel}`;
   }
 
+  // Etapas del Listado de Leads en Notion (columna Etapa, sincronizada desde Ropofy).
+  // El funnel muestra cada etapa tal cual, para que cuadre 1:1 con un filtro en Notion.
+  const NOTION_STAGES = [
+    { code: 1, label: '1. Pendiente asignación', group: 'path', color: '#CDD6FF' },
+    { code: 2, label: '2. Sin contacto del comercial', group: 'path', color: '#AEB8F5' },
+    { code: 3, label: '3. Contactado / agendando', group: 'path', color: '#F0B857' },
+    { code: 4, label: '4. Reunión / identificación de necesidades', group: 'path', color: COLORS.yellow },
+    { code: 5, label: '5. Propuesta en preparación', group: 'path', color: COLORS.blueSoft },
+    { code: 6, label: '6. Propuesta final (con $)', group: 'path', color: COLORS.blue, usd: 'proposal', usdLabel: 'Monto en propuesta' },
+    { code: 7, label: '7. Negociación', group: 'path', color: '#161C5A', usd: 'proposal', usdLabel: 'Monto en negociación' },
+    { code: 8, label: '8. Ganado', group: 'path', color: COLORS.green, usd: 'close', usdLabel: 'Monto cerrado' },
+    { code: 9, label: '9. Perdido', group: 'exit', color: COLORS.red, usd: 'proposal', usdLabel: 'Monto cotizado perdido' },
+    { code: 10, label: '10. Descartado (no calificaba)', group: 'exit', color: COLORS.muted }
+  ];
+
   function filteredFunnelStages() {
     const rows = commercialOpportunityRows();
-    const agg = aggregateOpportunities(rows);
-    return DATA.commercial.funnel.map(stage => {
-      if (stage.key === 'leads') return { ...stage, value: agg.leads, valueUsd: undefined };
-      const value = Number(agg[stage.key]) || 0;
-      const valueUsd = stage.key === 'lost' ? (Number(agg.lostUsd) || 0) : undefined;
-      return { ...stage, value, valueUsd };
+    return NOTION_STAGES.map(stage => {
+      const subset = rows.filter(row => Number(row.stageCode) === stage.code);
+      const valueUsd = stage.usd === 'close'
+        ? subset.reduce((sum, row) => sum + (Number(row.closeValue) || 0), 0)
+        : stage.usd === 'proposal'
+          ? subset.reduce((sum, row) => sum + (Number(row.proposalValue) || 0), 0)
+          : undefined;
+      return { ...stage, value: subset.length, valueUsd };
     });
   }
 
@@ -605,47 +622,39 @@
     const stages = filteredFunnelStages();
     const periodBadge = $('#funnelPeriodBadge');
     if (periodBadge) periodBadge.textContent = commercialFilterLabel();
-    const stageColors = ['#CDD6FF', COLORS.yellow, '#F0B857', COLORS.blue, COLORS.red, COLORS.gray, COLORS.green];
     const container = $('#funnelChart');
     destroyChart('funnel');
 
-    const leadCount = stages[0]?.value || 0;
-    const meetingsCount = stages[1]?.value || 0;
-    const proposalsCount = stages[2]?.value || 0;
-
-    const funnelRules = [
-      { base: leadCount || 1, label: 'Etapa base', formula: 'Leads entregados' },
-      { base: leadCount || 1, label: 'Cálculo', formula: 'Reuniones / leads entregados' },
-      { base: meetingsCount || 1, label: 'Cálculo', formula: 'Propuestas / reuniones' },
-      { base: meetingsCount || 1, label: 'Cálculo', formula: 'Propuesta final / reuniones' },
-      { base: meetingsCount || 1, label: 'Cálculo', formula: 'Propuestas activas / reuniones' },
-      { base: leadCount || 1, label: 'Cálculo', formula: 'Etapa Perdido / leads entregados' },
-      { base: proposalsCount || 1, label: 'Cálculo', formula: 'Cierres / propuestas' }
-    ];
-
-    const rowsHtml = stages.map((stage, index) => {
+    const leadCount = commercialOpportunityRows().length;
+    const stageRow = (stage, index) => {
       const totalRate = leadCount ? stage.value / leadCount * 100 : 0;
-      const effectiveRate = index === 0 ? 100 : (funnelRules[index].base ? stage.value / funnelRules[index].base * 100 : 0);
-      const amount = stage.valueUsd ? `<span>Monto asociado <strong>${money(stage.valueUsd)}</strong></span>` : '';
-      const conversionNote = index === 0 ? 'Etapa base' : `${percent(effectiveRate)} conversión según la fórmula definida`;
+      const amount = stage.usd ? `<span>${escapeHtml(stage.usdLabel)} <strong>${money(stage.valueUsd || 0)}</strong></span>` : '';
       return `<div class="funnel-row-wrap">
-        <button class="funnel-row" type="button" data-stage-index="${index}" aria-expanded="false" aria-label="${escapeHtml(stage.label)}: ${number(stage.value)}. Conversión ${percent(effectiveRate)}. Participación sobre leads ${percent(totalRate)}.">
-          <span class="funnel-row-name">${escapeHtml(stage.label)}</span>
+        <button class="funnel-row" type="button" data-stage-index="${index}" aria-expanded="false" aria-label="${escapeHtml(stage.label)}: ${number(stage.value)} leads, ${percent(totalRate)} del total.">
+          <span class="funnel-row-name" title="${escapeHtml(stage.label)}">${escapeHtml(stage.label)}</span>
           <span class="funnel-track">
-            <span class="funnel-bar" style="--bar-width:${clamp(totalRate, 0, 100)}%;--bar-color:${stageColors[index]}"></span>
+            <span class="funnel-bar" style="--bar-width:${clamp(totalRate, 0, 100)}%;--bar-color:${stage.color}"></span>
           </span>
-          <span class="funnel-row-value"><strong>${number(stage.value)}</strong><small>${percent(effectiveRate)}</small></span>
+          <span class="funnel-row-value"><strong>${number(stage.value)}</strong><small>${percent(totalRate)}</small></span>
         </button>
         <div class="funnel-detail" data-stage-detail="${index}" hidden>
-          <span>${funnelRules[index].label} <strong>${escapeHtml(funnelRules[index].formula)}</strong></span>
-          <span>Conversión de esta etapa <strong>${percent(effectiveRate)}</strong></span>
-          <span>Participación sobre leads <strong>${percent(totalRate)}</strong></span>
+          <span>Etapa en Notion <strong>${escapeHtml(stage.label)}</strong></span>
+          <span>Leads en esta etapa <strong>${number(stage.value)}</strong></span>
+          <span>Participación sobre ${number(leadCount)} leads <strong>${percent(totalRate)}</strong></span>
           ${amount}
         </div>
       </div>`;
-    }).join('');
+    };
+    const groupHtml = (group, title) => {
+      const items = stages.map((stage, index) => ({ stage, index })).filter(item => item.stage.group === group);
+      const count = items.reduce((sum, item) => sum + item.stage.value, 0);
+      return `<div class="funnel-group-label"><span>${title}</span><span>${number(count)} leads</span></div>`
+        + items.map(item => stageRow(item.stage, item.index)).join('');
+    };
+    const rowsHtml = groupHtml('path', 'Recorrido comercial') + groupHtml('exit', 'Salidas');
 
     container.innerHTML = `<div class="funnel-html-chart">
+      <div class="funnel-total"><span>Leads entregados</span><strong>${number(leadCount)}</strong></div>
       <div class="funnel-rows">${rowsHtml}</div>
       <div class="funnel-axis" aria-hidden="true">
         <span></span>
