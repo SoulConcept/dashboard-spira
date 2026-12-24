@@ -4,8 +4,8 @@ window.SPIRA_DATA = {
     "agency": "Soul Concept",
     "reportTitle": "Dashboard de performance comercial y ADS",
     "period": "2026",
-    "cutoff": "23 de diciembre de 2026 · actualización automática desde Notion",
-    "source": "Listado de Leads entregados + USD Total Inversión de Publicidad 2025–2026 · sincronizado el 23 de diciembre de 2026"
+    "cutoff": "24 de diciembre de 2026 · actualización automática desde Notion",
+    "source": "Listado de Leads entregados + USD Total Inversión de Publicidad 2025–2026 · sincronizado el 24 de diciembre de 2026"
   },
   "brand": {
     "red": "#E10613",
@@ -183,8 +183,8 @@ window.SPIRA_DATA = {
     "pipelineLost": 567600,
     "validation": {
       "sourceRows": 386,
-      "usableLeadRows": 384,
-      "blankRows": 2,
+      "usableLeadRows": 385,
+      "blankRows": 1,
       "qualifiedLeads2026Control": 280,
       "detailedRows2026": 280,
       "numberedDetailedRows2026": 278,
@@ -210,13 +210,13 @@ window.SPIRA_DATA = {
       },
       "qualifiedLeadsThroughAugust": 270,
       "qualifiedLeads2026": 280,
-      "investmentExportSnapshot": "23 de diciembre de 2026",
-      "commercialRowsSnapshot": "23 de diciembre de 2026",
+      "investmentExportSnapshot": "24 de diciembre de 2026",
+      "commercialRowsSnapshot": "24 de diciembre de 2026",
       "juneControlTotal": 35,
       "juneCountryRowsSum": 36,
       "juneControlDifference": 1,
       "source": "Exportaciones descargadas de las tres páginas de Notion el 26 de agosto de 2026",
-      "excludedRows": 2,
+      "excludedRows": 1,
       "incompleteRows": 0
     },
     "opportunities": [
@@ -8892,13 +8892,13 @@ window.SPIRA_DATA = {
         "sentDate": "4 de diciembre de 2026"
       },
       {
-        "stage": "4. Reunión / identificación de necesidades",
-        "stageCode": 4,
+        "stage": "6. Propuesta final (con $)",
+        "stageCode": 6,
         "lossReason": null,
         "stageSource": "Etapa",
         "historicalStatus": "Sin contacto",
         "channel": "Google",
-        "ropofySyncDate": "2026-12-19",
+        "ropofySyncDate": "2026-12-24",
         "serviceCategory": "Learning – Formación / capacitación",
         "requestedTopic": "Mejorar la detección de oportunidades comerciales y el cierre de ventas",
         "id": 377,
@@ -8907,8 +8907,8 @@ window.SPIRA_DATA = {
         "country": "México",
         "rawCountry": "México",
         "commercial": "Arantxa Gonzalez",
-        "status": "4. Reunión / identificación de necesidades",
-        "proposalValue": 0,
+        "status": "6. Propuesta final (con $)",
+        "proposalValue": 2000,
         "closeValue": 0,
         "origin": "Pago",
         "company": "Quezar sa de cv",
@@ -8961,13 +8961,13 @@ window.SPIRA_DATA = {
         "sentDate": "18 de diciembre de 2026"
       },
       {
-        "stage": "3. Contactado / agendando",
-        "stageCode": 3,
+        "stage": "4. Reunión / identificación de necesidades",
+        "stageCode": 4,
         "lossReason": null,
         "stageSource": "Etapa",
         "historicalStatus": "",
         "channel": "Google",
-        "ropofySyncDate": "2026-12-19",
+        "ropofySyncDate": "2026-12-24",
         "serviceCategory": "Learning – Formación / capacitación",
         "requestedTopic": "Capacitación en atención y servicio al cliente y en ventas",
         "id": 380,
@@ -8976,7 +8976,7 @@ window.SPIRA_DATA = {
         "country": "México",
         "rawCountry": "México",
         "commercial": "Arantxa Gonzalez",
-        "status": "3. Contactado / agendando",
+        "status": "4. Reunión / identificación de necesidades",
         "proposalValue": 0,
         "closeValue": 0,
         "origin": "Pago",
@@ -9051,6 +9051,29 @@ window.SPIRA_DATA = {
         "origin": "Pago",
         "company": "INNOVA CLUB",
         "sentDate": "17 de diciembre de 2026"
+      },
+      {
+        "stage": "2. Sin contacto del comercial",
+        "stageCode": 2,
+        "lossReason": null,
+        "stageSource": "Etapa",
+        "historicalStatus": "",
+        "channel": "Google",
+        "ropofySyncDate": "2026-12-24",
+        "serviceCategory": "Sin dato",
+        "requestedTopic": null,
+        "id": 384,
+        "year": 2026,
+        "monthIndex": 12,
+        "country": "Perú",
+        "rawCountry": "Perú",
+        "commercial": "Geraldine Palacios",
+        "status": "2. Sin contacto del comercial",
+        "proposalValue": 0,
+        "closeValue": 0,
+        "origin": "Orgánico",
+        "company": "Qroma",
+        "sentDate": "22 de diciembre de 2026"
       }
     ]
   },
@@ -9287,7 +9310,7 @@ window.SPIRA_DATA = {
   "investment": {
     "sourceUrl": "https://app.notion.com/p/soulcreative/USD-Total-Inversi-n-de-Publicidad-2025-2026-36c662d9fcba8015a715d35a4a01ae49?source=copy_link",
     "sourceLabel": "USD Total Inversión de Publicidad 2025–2026",
-    "snapshot": "23 de diciembre de 2026",
+    "snapshot": "24 de diciembre de 2026",
     "defaultBudget": 3000,
     "history": [
       {
@@ -9298,7 +9321,7 @@ window.SPIRA_DATA = {
         "linkedin": 90,
         "google": 0,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026"
+        "source": "Notion · sincronizado el 24 de diciembre de 2026"
       },
       {
         "year": 2025,
@@ -9308,7 +9331,7 @@ window.SPIRA_DATA = {
         "linkedin": 1192.93,
         "google": 21.35,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026"
+        "source": "Notion · sincronizado el 24 de diciembre de 2026"
       },
       {
         "year": 2025,
@@ -9318,7 +9341,7 @@ window.SPIRA_DATA = {
         "linkedin": 824.57,
         "google": 791.01,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026"
+        "source": "Notion · sincronizado el 24 de diciembre de 2026"
       },
       {
         "year": 2026,
@@ -9328,7 +9351,7 @@ window.SPIRA_DATA = {
         "linkedin": 757.7,
         "google": 964.66,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026"
+        "source": "Notion · sincronizado el 24 de diciembre de 2026"
       },
       {
         "year": 2026,
@@ -9338,7 +9361,7 @@ window.SPIRA_DATA = {
         "linkedin": 1390.55,
         "google": 940.96,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026"
+        "source": "Notion · sincronizado el 24 de diciembre de 2026"
       },
       {
         "year": 2026,
@@ -9348,7 +9371,7 @@ window.SPIRA_DATA = {
         "linkedin": 612.65,
         "google": 1960.48,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026"
+        "source": "Notion · sincronizado el 24 de diciembre de 2026"
       },
       {
         "year": 2026,
@@ -9358,7 +9381,7 @@ window.SPIRA_DATA = {
         "linkedin": 750.11,
         "google": 1461,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026"
+        "source": "Notion · sincronizado el 24 de diciembre de 2026"
       },
       {
         "year": 2026,
@@ -9368,7 +9391,7 @@ window.SPIRA_DATA = {
         "linkedin": 130.28,
         "google": 1649.03,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026"
+        "source": "Notion · sincronizado el 24 de diciembre de 2026"
       },
       {
         "year": 2026,
@@ -9378,7 +9401,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 2985.84,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026"
+        "source": "Notion · sincronizado el 24 de diciembre de 2026"
       },
       {
         "year": 2026,
@@ -9388,7 +9411,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 2987.33,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026"
+        "source": "Notion · sincronizado el 24 de diciembre de 2026"
       },
       {
         "year": 2026,
@@ -9398,7 +9421,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 3515.73,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026"
+        "source": "Notion · sincronizado el 24 de diciembre de 2026"
       },
       {
         "year": 2026,
@@ -9408,7 +9431,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 2904.17,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026"
+        "source": "Notion · sincronizado el 24 de diciembre de 2026"
       },
       {
         "year": 2026,
@@ -9418,7 +9441,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 3029.83,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026"
+        "source": "Notion · sincronizado el 24 de diciembre de 2026"
       },
       {
         "year": 2026,
@@ -9428,7 +9451,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 2928.27,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026"
+        "source": "Notion · sincronizado el 24 de diciembre de 2026"
       },
       {
         "year": 2026,
@@ -9438,7 +9461,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 1352.89,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026"
+        "source": "Notion · sincronizado el 24 de diciembre de 2026"
       }
     ],
     "countryHistory": [
@@ -9450,7 +9473,7 @@ window.SPIRA_DATA = {
         "linkedin": 9,
         "google": 0,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "CAM"
       },
       {
@@ -9461,7 +9484,7 @@ window.SPIRA_DATA = {
         "linkedin": 119.23,
         "google": 0,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "CAM"
       },
       {
@@ -9472,7 +9495,7 @@ window.SPIRA_DATA = {
         "linkedin": 88.11,
         "google": 0,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "CAM"
       },
       {
@@ -9483,7 +9506,7 @@ window.SPIRA_DATA = {
         "linkedin": 106,
         "google": 141.76,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "CAM"
       },
       {
@@ -9494,7 +9517,7 @@ window.SPIRA_DATA = {
         "linkedin": 263,
         "google": 158.2,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "CAM"
       },
       {
@@ -9505,7 +9528,7 @@ window.SPIRA_DATA = {
         "linkedin": 114,
         "google": 224.34,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "CAM"
       },
       {
@@ -9516,7 +9539,7 @@ window.SPIRA_DATA = {
         "linkedin": 75,
         "google": 127.05,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "CAM"
       },
       {
@@ -9527,7 +9550,7 @@ window.SPIRA_DATA = {
         "linkedin": 13,
         "google": 206.58,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "CAM"
       },
       {
@@ -9538,7 +9561,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 384.89,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "CAM"
       },
       {
@@ -9549,7 +9572,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 446.94,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "CAM"
       },
       {
@@ -9560,7 +9583,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 224.79,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "CAM"
       },
       {
@@ -9571,7 +9594,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 0,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "CAM"
       },
       {
@@ -9582,7 +9605,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 0,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "CAM"
       },
       {
@@ -9593,7 +9616,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 0,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "CAM"
       },
       {
@@ -9604,7 +9627,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 0,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "CAM"
       },
       {
@@ -9615,7 +9638,7 @@ window.SPIRA_DATA = {
         "linkedin": 31.5,
         "google": 0,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Colombia"
       },
       {
@@ -9626,7 +9649,7 @@ window.SPIRA_DATA = {
         "linkedin": 417.5255,
         "google": 21.35,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Colombia"
       },
       {
@@ -9637,7 +9660,7 @@ window.SPIRA_DATA = {
         "linkedin": 460.16,
         "google": 333.72,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Colombia"
       },
       {
@@ -9648,7 +9671,7 @@ window.SPIRA_DATA = {
         "linkedin": 224,
         "google": 407.07,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Colombia"
       },
       {
@@ -9659,7 +9682,7 @@ window.SPIRA_DATA = {
         "linkedin": 422,
         "google": 430.92,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Colombia"
       },
       {
@@ -9670,7 +9693,7 @@ window.SPIRA_DATA = {
         "linkedin": 189,
         "google": 657.44,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Colombia"
       },
       {
@@ -9681,7 +9704,7 @@ window.SPIRA_DATA = {
         "linkedin": 262.5,
         "google": 640.6,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Colombia"
       },
       {
@@ -9692,7 +9715,7 @@ window.SPIRA_DATA = {
         "linkedin": 45.5,
         "google": 428.73,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Colombia"
       },
       {
@@ -9703,7 +9726,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 686.39,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Colombia"
       },
       {
@@ -9714,7 +9737,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 648.17,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Colombia"
       },
       {
@@ -9725,7 +9748,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 1112.13,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Colombia"
       },
       {
@@ -9736,7 +9759,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 717.77,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Colombia"
       },
       {
@@ -9747,7 +9770,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 1011.04,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Colombia"
       },
       {
@@ -9758,7 +9781,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 1440.31,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Colombia"
       },
       {
@@ -9769,7 +9792,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 674.02,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Colombia"
       },
       {
@@ -9780,7 +9803,7 @@ window.SPIRA_DATA = {
         "linkedin": 31.5,
         "google": 0,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "México"
       },
       {
@@ -9791,7 +9814,7 @@ window.SPIRA_DATA = {
         "linkedin": 417.5255,
         "google": 0,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "México"
       },
       {
@@ -9802,7 +9825,7 @@ window.SPIRA_DATA = {
         "linkedin": 122.79,
         "google": 333.73,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "México"
       },
       {
@@ -9813,7 +9836,7 @@ window.SPIRA_DATA = {
         "linkedin": 289,
         "google": 140.84,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "México"
       },
       {
@@ -9824,7 +9847,7 @@ window.SPIRA_DATA = {
         "linkedin": 431,
         "google": 159.63,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "México"
       },
       {
@@ -9835,7 +9858,7 @@ window.SPIRA_DATA = {
         "linkedin": 186,
         "google": 475.62,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "México"
       },
       {
@@ -9846,7 +9869,7 @@ window.SPIRA_DATA = {
         "linkedin": 262.5,
         "google": 369.49,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "México"
       },
       {
@@ -9857,7 +9880,7 @@ window.SPIRA_DATA = {
         "linkedin": 45.5,
         "google": 535.44,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "México"
       },
       {
@@ -9868,7 +9891,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 1323.48,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "México"
       },
       {
@@ -9879,7 +9902,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 1211.04,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "México"
       },
       {
@@ -9890,7 +9913,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 1198.94,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "México"
       },
       {
@@ -9901,7 +9924,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 996.59,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "México"
       },
       {
@@ -9912,7 +9935,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 999.28,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "México"
       },
       {
@@ -9923,7 +9946,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 1462.66,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "México"
       },
       {
@@ -9934,7 +9957,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 678.87,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "México"
       },
       {
@@ -9945,7 +9968,7 @@ window.SPIRA_DATA = {
         "linkedin": 18,
         "google": 0,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Perú"
       },
       {
@@ -9956,7 +9979,7 @@ window.SPIRA_DATA = {
         "linkedin": 238.586,
         "google": 0,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Perú"
       },
       {
@@ -9967,7 +9990,7 @@ window.SPIRA_DATA = {
         "linkedin": 153.51,
         "google": 122.57,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Perú"
       },
       {
@@ -9978,7 +10001,7 @@ window.SPIRA_DATA = {
         "linkedin": 139,
         "google": 273.87,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Perú"
       },
       {
@@ -9989,7 +10012,7 @@ window.SPIRA_DATA = {
         "linkedin": 274,
         "google": 191.07,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Perú"
       },
       {
@@ -10000,7 +10023,7 @@ window.SPIRA_DATA = {
         "linkedin": 124,
         "google": 600.61,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Perú"
       },
       {
@@ -10011,7 +10034,7 @@ window.SPIRA_DATA = {
         "linkedin": 150,
         "google": 323.92,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Perú"
       },
       {
@@ -10022,7 +10045,7 @@ window.SPIRA_DATA = {
         "linkedin": 26,
         "google": 467,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Perú"
       },
       {
@@ -10033,7 +10056,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 591.08,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Perú"
       },
       {
@@ -10044,7 +10067,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 681.18,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Perú"
       },
       {
@@ -10055,7 +10078,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 979.92,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Perú"
       },
       {
@@ -10066,7 +10089,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 1189.81,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Perú"
       },
       {
@@ -10077,7 +10100,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 1019.51,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Perú"
       },
       {
@@ -10088,7 +10111,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 25.3,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Perú"
       },
       {
@@ -10099,7 +10122,7 @@ window.SPIRA_DATA = {
         "linkedin": 0,
         "google": 0,
         "leads": null,
-        "source": "Notion · sincronizado el 23 de diciembre de 2026",
+        "source": "Notion · sincronizado el 24 de diciembre de 2026",
         "country": "Perú"
       }
     ]
